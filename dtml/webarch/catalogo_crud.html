@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>FALP - Falegnameria</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="FALP, Falegnameria, Leoncini, Prodotti su misura" name="keywords" />
+    <meta content="produzione e del commercio di arredo per la casa offrendo alla clientela la possibilità di poter scegliere e creare prodotti su misura" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" />
+
+    <!-- Latest Font Awesome CDN -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border position-relative txt-primary"
+        style="width: 3rem; height: 3rem"
+        role="status"
+      ></div>
+    </div>
+    <!-- Spinner End -->
+
+     <!-- Navbar Start -->
+    <[navbar]>
+    <!-- Navbar End -->
+
+
+    
+<!-- catalogo crud start -->
+<div class="container py-5 position-relative" style="z-index: 1;">
+  <div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+      <div class="card shadow-sm">
+        <div class="card-body p-4">
+          <h3 class="mb-4 fw-bold text-center txt-primary">Aggiungi nuovo prodotto</h3>
+          
+          <form action="action/catalogo_create_action.php" method="post" enctype="multipart/form-data">
+            
+            <!-- Selezione categoria -->
+            <div class="mb-3">
+              <label for="categoria" class="form-label fw-semibold">Categoria</label>
+              <select id="categoria" name="categoria" class="form-select" required>
+                <option value="" selected disabled>Seleziona categoria...</option>
+                <option value="finestre">Finestre</option>
+                <option value="porte">Porte</option>
+                <option value="sistemi_oscuranti">Sistemi Oscuranti</option>
+                <option value="armadi">Armadi</option>
+                <option value="cucine">Cucine</option>
+                <option value="scale">Scale</option>
+                <option value="zona_giorno">Zona Giorno</option>
+                <option value="attivita_commerciali">Attività Commerciali</option>
+                <option value="portoni_blindati">Portoni Blindati</option>
+              </select>
+            </div>
+
+            <!-- Campi comuni -->
+            <div id="campi-comuni">
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Nome</label>
+                <input type="text" name="nome" class="form-control" placeholder="Inserisci il nome" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Descrizione</label>
+                <textarea name="descrizione" class="form-control" placeholder="Inserisci la descrizione" required></textarea>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Prezzo (€)</label>
+                <input type="number" step="0.01" name="prezzo" class="form-control" placeholder="Inserisci il prezzo" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Foto</label>
+                <input type="file" name="foto" class="form-control" accept="image/*" required>
+              </div>
+            </div>
+
+            <!-- Campi extra per attributi_generali -->
+            <div id="extra-generali" class="extra-fields" style="display:none;">
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Larghezza (cm)</label>
+                <input type="number" name="larghezza" step="0.01" class="form-control" placeholder="Inserisci la larghezza">
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Altezza (cm)</label>
+                <input type="number" name="altezza" step="0.01" class="form-control" placeholder="Inserisci l'altezza">
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Materiale</label>
+                <input type="text" name="materiale" class="form-control" placeholder="Inserisci il materiale">
+              </div>
+            </div>
+
+            <!-- Campi extra per portoni_blindati -->
+            <div id="extra-portoni" class="extra-fields" style="display:none;">
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Livello sicurezza</label>
+                <input type="text" name="livello_sicurezza" class="form-control" placeholder="Inserisci il livello di sicurezza">
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Colore</label>
+                <input type="text" name="colore" class="form-control" placeholder="Inserisci il colore">
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Aggiungi prodotto</button>
+          </form>
+
+          <div class="text-center mt-3">
+            <small><a href="dashboard.php" class="txt-primary fw-semibold">Torna alla dashboard</a></small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('categoria').addEventListener('change', function() {
+  const categoria = this.value;
+  document.querySelectorAll('.extra-fields').forEach(div => div.style.display = 'none');
+
+  if (['finestre','porte','sistemi_oscuranti'].includes(categoria)) {
+    document.getElementById('extra-generali').style.display = 'block';
+  } else if (categoria === 'portoni_blindati') {
+    document.getElementById('extra-portoni').style.display = 'block';
+  }
+});
+</script>
+<!-- catalogo crud end -->
+
+
+
+    
+
+
+    <!-- Footer Start -->
+      <[footer]>
+    <!-- Footer End -->
+
+    
+
+    <!-- Font Awesome Icon -->
+    <script
+      src="https://kit.fontawesome.com/6259f20fe9.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Load the jQuery library, version 3.4.1 -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <!-- Load the compiled Bootstrap JavaScript library -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Load the WOW.js library for revealing animations when scrolling -->
+    <script src="lib/wow/wow.min.js"></script>
+
+    <!-- Load the Easing library to add custom easing effects to animations -->
+    <script src="lib/easing/easing.min.js"></script>
+
+    <!-- Load the Waypoints library to trigger functions when you scroll to a certain point -->
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Load the CounterUp library for animated counting numbers -->
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Load the Owl Carousel library for creating responsive carousel sliders -->
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Load the Moment.js library for date and time manipulation -->
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+
+    <!-- Load the Moment Timezone library for handling time zone data with Moment.js -->
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+
+    <!-- Load the Tempus Dominus Bootstrap 4 library for creating date-time pickers -->
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Custom Javascript -->
+    <script src="js/main.js"></script>
+
+
+    
+  </body>
+</html>

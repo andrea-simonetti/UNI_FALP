@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>FALP - Falegnameria</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="FALP, Falegnameria, Leoncini, Prodotti su misura" name="keywords" />
+    <meta content="produzione e del commercio di arredo per la casa offrendo alla clientela la possibilità di poter scegliere e creare prodotti su misura" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" />
+
+    <!-- Latest Font Awesome CDN -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border position-relative txt-primary"
+        style="width: 3rem; height: 3rem"
+        role="status"
+      ></div>
+    </div>
+    <!-- Spinner End -->
+
+     <!-- Navbar Start -->
+    <[navbar]>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div
+      class="container-fluid page-header py-5 mb-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container py-5">
+        <h1 class="display-1 text-white animated slideInDown">Registrati</h1>
+        <nav aria-label="breadcrumb animated slideInDown">
+          <ol class="breadcrumb text-uppercase mb-0">
+            <li class="breadcrumb-item">
+              <a class="text-white" href="index.php">Home</a>
+            </li>
+            <li class="breadcrumb-item txt-primary" aria-current="page">
+              Registrati
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- Page Header End -->
+
+<!-- Register Form -->
+    <div class="container py-5 position-relative" style="z-index: 1;">
+      <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+          <div class="card shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="mb-4 fw-bold text-center txt-primary">Crea un nuovo account</h3>
+              <form action="action/register_action.php" method="post" novalidate>
+                <div class="mb-3">
+                  <label for="nome" class="form-label fw-semibold">Nome</label>
+                  <input type="text" class="form-control" id="nome" name="nome" placeholder="Inserisci il nome" required />
+                </div>
+                <div class="mb-3">
+                  <label for="cognome" class="form-label fw-semibold">Cognome</label>
+                  <input type="text" class="form-control" id="cognome" name="cognome" placeholder="Inserisci il cognome" required />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label fw-semibold">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="Inserisci l'email" required />
+                </div>
+                <div class="mb-3">
+                  <label for="password" class="form-label fw-semibold">Password</label>
+                  <input type="password" class="form-control" id="password" name="password" placeholder="Inserisci la password" required minlength="6" />
+                </div>
+                <div class="mb-4">
+                  <label for="password_confirm" class="form-label fw-semibold">Conferma Password</label>
+                  <input type="password" class="form-control" id="password_confirm" name="password_confirm" placeholder="Ripeti la password" required minlength="6" />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Registrati</button>
+              </form>
+              <div class="text-center mt-3">
+                <small>Hai già un account? <a href="login.php" class="txt-primary fw-semibold">Accedi</a></small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Start -->
+      <[footer]>
+    <!-- Footer End -->
+
+    
+
+    <!-- Font Awesome Icon -->
+    <script
+      src="https://kit.fontawesome.com/6259f20fe9.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Load the jQuery library, version 3.4.1 -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <!-- Load the compiled Bootstrap JavaScript library -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Load the WOW.js library for revealing animations when scrolling -->
+    <script src="lib/wow/wow.min.js"></script>
+
+    <!-- Load the Easing library to add custom easing effects to animations -->
+    <script src="lib/easing/easing.min.js"></script>
+
+    <!-- Load the Waypoints library to trigger functions when you scroll to a certain point -->
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Load the CounterUp library for animated counting numbers -->
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Load the Owl Carousel library for creating responsive carousel sliders -->
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Load the Moment.js library for date and time manipulation -->
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+
+    <!-- Load the Moment Timezone library for handling time zone data with Moment.js -->
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+
+    <!-- Load the Tempus Dominus Bootstrap 4 library for creating date-time pickers -->
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Custom Javascript -->
+    <script src="js/main.js"></script>
+
+    <!-- Validazione password -->
+    <script>
+      const form = document.querySelector('form');
+      form.addEventListener('submit', function (e) {
+        const pwd = document.getElementById('password').value;
+        const pwdConf = document.getElementById('password_confirm').value;
+        if (pwd !== pwdConf) {
+          e.preventDefault();
+          alert('Le password non corrispondono.');
+        }
+      });
+    </script>
+    
+  </body>
+</html>

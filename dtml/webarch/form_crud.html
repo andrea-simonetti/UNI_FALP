@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>FALP - Falegnameria</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="FALP, Falegnameria, Leoncini, Prodotti su misura" name="keywords" />
+    <meta content="produzione e del commercio di arredo per la casa offrendo alla clientela la possibilità di poter scegliere e creare prodotti su misura" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" />
+
+    <!-- Latest Font Awesome CDN -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border position-relative txt-primary"
+        style="width: 3rem; height: 3rem"
+        role="status"
+      ></div>
+    </div>
+    <!-- Spinner End -->
+
+     <!-- Navbar Start -->
+    <[navbar]>
+    <!-- Navbar End -->
+
+
+    
+<!-- form crud start -->
+<div class="container my-5">
+  <h2 class="mb-4 text-center txt-primary">Gestione Richieste</h2>
+
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Email</th>
+        <th>Messaggio</th>
+        <th>Data invio</th>
+        <th>Azioni</th>
+      </tr>
+    </thead>
+    <tbody>
+      <[foreach]>
+        <tr>
+          <td><[email]></td>
+          <td><[messaggio]></td>
+          <td><[data_invio]></td>
+          <td>
+            <a href="<[mailto_link]>" class="btn btn-primary btn-sm">Rispondi</a>
+            <a href="action/richiesta_gestita_action.php?id=<[id]>"
+               class="btn btn-success btn-sm"
+               onclick="return confirm('Segnare come gestita ed eliminare?')">
+               Gestita
+            </a>
+          </td>
+        </tr>
+      <[/foreach]>
+    </tbody>
+  </table>
+</div>
+<!-- form crud end -->
+
+
+
+
+    
+
+
+    <!-- Footer Start -->
+      <[footer]>
+    <!-- Footer End -->
+
+    
+
+    <!-- Font Awesome Icon -->
+    <script
+      src="https://kit.fontawesome.com/6259f20fe9.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Load the jQuery library, version 3.4.1 -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <!-- Load the compiled Bootstrap JavaScript library -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Load the WOW.js library for revealing animations when scrolling -->
+    <script src="lib/wow/wow.min.js"></script>
+
+    <!-- Load the Easing library to add custom easing effects to animations -->
+    <script src="lib/easing/easing.min.js"></script>
+
+    <!-- Load the Waypoints library to trigger functions when you scroll to a certain point -->
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Load the CounterUp library for animated counting numbers -->
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Load the Owl Carousel library for creating responsive carousel sliders -->
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Load the Moment.js library for date and time manipulation -->
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+
+    <!-- Load the Moment Timezone library for handling time zone data with Moment.js -->
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+
+    <!-- Load the Tempus Dominus Bootstrap 4 library for creating date-time pickers -->
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Custom Javascript -->
+    <script src="js/main.js"></script>
+
+
+    
+  </body>
+</html>
