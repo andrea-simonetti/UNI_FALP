@@ -7,25 +7,18 @@
     <meta content="FALP, Falegnameria, Leoncini, Prodotti su misura" name="keywords" />
     <meta content="produzione e del commercio di arredo per la casa offrendo alla clientela la possibilità di poter scegliere e creare prodotti su misura" name="description" />
 
-   <link href="img/favicon.png" rel="icon" />
+    <link href="img/favicon.png" rel="icon" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
     <link href="lib/animate/animate.min.css" rel="stylesheet" />
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
     <link href="css/bootstrap.min.css" rel="stylesheet" />
     <link href="css/style.css" rel="stylesheet" />
+  </head>
 
   <body>
-
     <!-- Spinner Start -->
-    <div
-      id="spinner"
-      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
-    >
-      <div
-        class="spinner-border position-relative txt-primary"
-        style="width: 3rem; height: 3rem"
-        role="status"
-      ></div>
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+      <div class="spinner-border position-relative txt-primary" style="width: 3rem; height: 3rem" role="status"></div>
     </div>
     <!-- Spinner End -->
 
@@ -38,89 +31,178 @@
     <!-- Carousel End -->
 
     <!-- Facts Start -->
-    <[facts_home]>
+    <section>
+      <div class="container-xxl py-5">
+        <div class="container pt-5">
+          <div class="row g-4">
+
+            <!-- d1 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+              <div class="fact-item text-center bg-light h-100 px-3 py-5 pt-0">
+                <div class="fact-icon mb-4">
+                  <i class="fa-solid fa-comments fa-3x"></i>
+                </div>
+                <h3 class="mb-3"><[d1_titolo]></h3>
+                <p class="mb-0"><[d1_testo]></p>
+
+                <!-- Bottone modifica (visibile solo se ha CRUD) -->
+                <div class="mt-2" <[d1_edit_btn_hidden]>>
+                  <button type="button" id="d1-edit-btn" class="btn btn-sm btn-outline-secondary">Modifica</button>
+                </div>
+
+                <!-- Form inline d1 -->
+                <form id="d1-edit-form" method="post" class="card mt-3" style="display:none;">
+                  <input type="hidden" name="id" value="<[d1_id]>">
+                  <input type="hidden" name="csrf" value="<[csrf_token]>">
+                  <div class="card-body">
+                    <div class="mb-3">
+                      <label class="form-label">Titolo</label>
+                      <input type="text" class="form-control" name="titolo" value="<[d1_titolo]>">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Testo (HTML)</label>
+                      <textarea class="form-control" name="testo" rows="10"><[d1_testo]></textarea>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="submit" class="btn btn-primary btn-sm">Salva</button>
+                      <button type="button" id="d1-cancel" class="btn btn-light btn-sm">Annulla</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- d2 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+              <div class="fact-item text-center bg-light h-100 px-3 py-5 pt-0">
+                <div class="fact-icon mb-4">
+                  <i class="fa-solid fa-drafting-compass fa-3x"></i>
+                </div>
+                <h3 class="mb-3"><[d2_titolo]></h3>
+                <p class="mb-0"><[d2_testo]></p>
+
+                <!-- Bottone modifica -->
+                <div class="mt-2" <[d2_edit_btn_hidden]>>
+                  <button type="button" id="d2-edit-btn" class="btn btn-sm btn-outline-secondary">Modifica</button>
+                </div>
+
+                <!-- Form inline d2 -->
+                <form id="d2-edit-form" method="post" class="card mt-3" style="display:none;">
+                  <input type="hidden" name="id" value="<[d2_id]>">
+                  <input type="hidden" name="csrf" value="<[csrf_token]>">
+                  <div class="card-body">
+                    <div class="mb-3">
+                      <label class="form-label">Titolo</label>
+                      <input type="text" class="form-control" name="titolo" value="<[d2_titolo]>">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Testo (HTML)</label>
+                      <textarea class="form-control" name="testo" rows="10"><[d2_testo]></textarea>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="submit" class="btn btn-primary btn-sm">Salva</button>
+                      <button type="button" id="d2-cancel" class="btn btn-light btn-sm">Annulla</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- d3 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+              <div class="fact-item text-center bg-light h-100 px-3 py-5 pt-0">
+                <div class="fact-icon mb-4">
+                  <i class="fa-solid fa-truck-fast fa-3x"></i>
+                </div>
+                <h3 class="mb-3"><[d3_titolo]></h3>
+                <p class="mb-0"><[d3_testo]></p>
+
+                <!-- Bottone modifica -->
+                <div class="mt-2" <[d3_edit_btn_hidden]>>
+                  <button type="button" id="d3-edit-btn" class="btn btn-sm btn-outline-secondary">Modifica</button>
+                </div>
+
+                <!-- Form inline d3 -->
+                <form id="d3-edit-form" method="post" class="card mt-3" style="display:none;">
+                  <input type="hidden" name="id" value="<[d3_id]>">
+                  <input type="hidden" name="csrf" value="<[csrf_token]>">
+                  <div class="card-body">
+                    <div class="mb-3">
+                      <label class="form-label">Titolo</label>
+                      <input type="text" class="form-control" name="titolo" value="<[d3_titolo]>">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Testo (HTML)</label>
+                      <textarea class="form-control" name="testo" rows="10"><[d3_testo]></textarea>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="submit" class="btn btn-primary btn-sm">Salva</button>
+                      <button type="button" id="d3-cancel" class="btn btn-light btn-sm">Annulla</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Facts End -->
 
-    <!-- chi siamo Start -->
-    <[chi_siamo_home]>
-    <!-- chi siamo End -->
-
     <!-- Catalogo Start -->
-     <[catalogo_home]>
+    <[catalogo_home]>
     <!-- Catalogo End -->
-
- 
 
     <!-- Footer Start -->
     <[footer]>
     <!-- Footer End -->
 
-  
-
-    <!-- Font Awesome Icon -->
-    <script
-      src="https://kit.fontawesome.com/6259f20fe9.js"
-      crossorigin="anonymous"
-    ></script>
-
-    <!-- Load the jQuery library, version 3.4.1 -->
+    <!-- JS libs -->
+    <script src="https://kit.fontawesome.com/6259f20fe9.js" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-
-    <!-- Load the compiled Bootstrap JavaScript library -->
     <script src="js/bootstrap.min.js"></script>
-
-    <!-- Load the WOW.js library for revealing animations when scrolling -->
     <script src="lib/wow/wow.min.js"></script>
-
-    <!-- Load the Easing library to add custom easing effects to animations -->
     <script src="lib/easing/easing.min.js"></script>
-
-    <!-- Load the Waypoints library to trigger functions when you scroll to a certain point -->
     <script src="lib/waypoints/waypoints.min.js"></script>
-
-    <!-- Load the CounterUp library for animated counting numbers -->
     <script src="lib/counterup/counterup.min.js"></script>
-
-    <!-- Load the Owl Carousel library for creating responsive carousel sliders -->
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Load the Moment.js library for date and time manipulation -->
     <script src="lib/tempusdominus/js/moment.min.js"></script>
-
-    <!-- Load the Moment Timezone library for handling time zone data with Moment.js -->
     <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
-
-    <!-- Load the Tempus Dominus Bootstrap 4 library for creating date-time pickers -->
     <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
 
-    
+    <!-- Toggle form inline per d1, d2, d3 -->
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const form = document.getElementById("appointmentForm");
+      (function () {
+        var sections = [
+          { btn: 'd1-edit-btn', form: 'd1-edit-form', cancel: 'd1-cancel' },
+          { btn: 'd2-edit-btn', form: 'd2-edit-form', cancel: 'd2-cancel' },
+          { btn: 'd3-edit-btn', form: 'd3-edit-form', cancel: 'd3-cancel' }
+        ];
 
-        form.addEventListener("submit", function (event) {
-          event.preventDefault(); // Prevent page reload
+        sections.forEach(function (s) {
+          var btn    = document.getElementById(s.btn);
+          var form   = document.getElementById(s.form);
+          var cancel = document.getElementById(s.cancel);
 
-          // Validate form inputs if necessary (optional)
-          // Example: Check if all required fields are filled
-          if (!form.checkValidity()) {
-            form.reportValidity();
-            return;
+          if (!btn || !form) return;
+
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            form.style.display = 'block';
+            if (btn.parentElement) btn.parentElement.style.display = 'none';
+          });
+
+          if (cancel) {
+            cancel.addEventListener('click', function () {
+              form.style.display = 'none';
+              if (btn.parentElement) btn.parentElement.style.display = 'block';
+            });
           }
-
-          // Display the success modal
-          const successModal = new bootstrap.Modal(
-            document.getElementById("successModal")
-          );
-          successModal.show();
-
-          // Clear the form (optional)
-          form.reset();
         });
-      });
+      })();
     </script>
 
-    <!-- Custom Javascript -->
     <script src="js/main.js"></script>
   </body>
 </html>

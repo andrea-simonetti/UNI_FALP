@@ -47,118 +47,118 @@
     </div>
     <!-- Spinner End -->
 
-     <!-- Navbar Start -->
+    <!-- Navbar Start -->
     <[navbar]>
     <!-- Navbar End -->
 
-
-
     <!-- Page Header Start -->
-    <div
-      class="container-fluid page-header py-5 mb-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
       <div class="container py-5">
         <h1 class="display-1 text-white animated slideInDown">Chi siamo</h1>
-        <nav aria-label="breadcrumb animated slideInDown">
+        <nav aria-label="breadcrumb" class="animated slideInDown">
           <ol class="breadcrumb text-uppercase mb-0">
-            <li class="breadcrumb-item">
-              <a class="text-white" href="index.php">Home</a>
-            </li>
-            <li class="breadcrumb-item txt-primary" aria-current="page">
-              Chi siamo
-            </li>
+            <li class="breadcrumb-item"><a class="text-white" href="index.php">Home</a></li>
+            <li class="breadcrumb-item txt-primary" aria-current="page">Chi siamo</li>
           </ol>
         </nav>
       </div>
     </div>
     <!-- Page Header End -->
 
-   <!-- chi siamo Start -->
-<section>
-  <div class="container-xxl py-5">
-    <div class="container">
-      <div class="row g-5">
-        <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-          <h1 class="display-5 mb-4">Chi siamo</h1>
-          <p>
-            <strong>FALP SRL</strong> è una falegnameria a conduzione familiare con radici profonde e uno sguardo sempre rivolto al futuro. 
-            Nata a Rieti e giunta oggi alla quarta generazione, porta avanti una tradizione artigianale fatta di passione, precisione e rispetto per il legno, 
-            tramandata di padre in figlio.
-          </p>
-          <p>
-            Nel nostro laboratorio, l’esperienza manuale si unisce alle tecnologie più avanzate — sistemi CAD/CAM, macchinari CNC 4.0, rendering fotorealistici — 
-            per trasformare ogni idea in un progetto concreto, personalizzato e curato in ogni dettaglio.
-          </p>
-          <p>
-            Realizziamo arredamenti su misura per ogni ambiente della casa: cucine, zona giorno, camere da letto, infissi e complementi. 
-            Ogni realizzazione nasce da un confronto diretto con il cliente e si sviluppa intorno alle sue esigenze, fino a diventare forma, funzione ed emozione. 
-            Collaboriamo con privati, aziende e professionisti del settore per offrire soluzioni sartoriali, capaci di unire estetica, praticità e durata nel tempo.
-          </p>
-          <p>
-            In FALP crediamo che ogni casa debba raccontare la storia di chi la abita. Per questo ogni progetto è unico. 
-            La nostra missione è dare forma all’identità di chi ci sceglie, con mobili e ambienti belli da vedere, confortevoli da vivere e pensati per durare nel tempo.
-          </p>
+    <!-- Chi siamo Start -->
+    <section>
+      <div class="container-xxl py-5">
+        <div class="container">
+          <div class="row g-5">
+
+            <!-- Testo -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+              <h1 class="display-5 mb-3"><[chi_siamo_titolo]></h1>
+
+             
+              <div id="chi-siamo-testo" class="mb-2">
+                <[chi_siamo_testo]>
+              </div>
+
+             <div class="mt-2" <[chi_siamo_edit_btn_hidden]>>
+                <button type="button" id="chi-siamo-edit-btn" class="btn btn-sm btn-outline-secondary">Modifica</button>
+              </div>
+
+
+              <!-- FORM inline (nascosto di default) -->
+              <form id="chi-siamo-edit-form" method="post" class="card mt-3" style="display:none;">
+                <input type="hidden" name="id" value="<[chi_siamo_id]>">
+                <input type="hidden" name="csrf" value="<[csrf_token]>">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <label class="form-label">Titolo</label>
+                    <input type="text" class="form-control" name="titolo" value="<[chi_siamo_titolo]>">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Testo (HTML)</label>
+                    <textarea class="form-control" name="testo" rows="10"><[chi_siamo_testo]></textarea>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary btn-sm">Salva</button>
+                    <button type="button" id="chi-siamo-cancel" class="btn btn-light btn-sm">Annulla</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <!-- Immagine -->
+            <div class="col-lg-5 d-flex align-items-center justify-content-center wow fadeIn" data-wow-delay="0.1s">
+              <img class="img-fluid rounded shadow" src="img/about.png" alt="Sede FALP" />
+            </div>
+
+          </div>
         </div>
-       
-        <div class="col-lg-5 d-flex align-items-center justify-content-center wow fadeIn" data-wow-delay="0.1s">
-  <img class="img-fluid rounded shadow" src="img/about.png" alt="Sede FALP" />
-</div>
-
-
       </div>
-    </div>
-  </div>
-</section>
-<!-- chi siamo End -->
+    </section>
+    <!-- Chi siamo End -->
 
-
-
-    
-
-  <!-- Footer Start -->
+    <!-- Footer Start -->
     <[footer]>
     <!-- Footer End -->
 
-    
-
-    <!-- Font Awesome Icon -->
-    <script
-      src="https://kit.fontawesome.com/6259f20fe9.js"
-      crossorigin="anonymous"
-    ></script>
-
-    <!-- Load the jQuery library, version 3.4.1 -->
+    <!-- JS -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-
-    <!-- Load the compiled Bootstrap JavaScript library -->
     <script src="js/bootstrap.min.js"></script>
-
-    <!-- Load the WOW.js library for revealing animations when scrolling -->
     <script src="lib/wow/wow.min.js"></script>
-
-    <!-- Load the Easing library to add custom easing effects to animations -->
     <script src="lib/easing/easing.min.js"></script>
-
-    <!-- Load the Waypoints library to trigger functions when you scroll to a certain point -->
     <script src="lib/waypoints/waypoints.min.js"></script>
-
-    <!-- Load the CounterUp library for animated counting numbers -->
     <script src="lib/counterup/counterup.min.js"></script>
-
-    <!-- Load the Owl Carousel library for creating responsive carousel sliders -->
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Load the Moment.js library for date and time manipulation -->
     <script src="lib/tempusdominus/js/moment.min.js"></script>
-
-    <!-- Load the Moment Timezone library for handling time zone data with Moment.js -->
     <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
-
-    <!-- Load the Tempus Dominus Bootstrap 4 library for creating date-time pickers -->
     <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
-
-    <!-- Custom Javascript -->
     <script src="js/main.js"></script>
+
+    <!-- Toggle form inline -->
+    <script>
+      (function () {
+        var btn = document.getElementById('chi-siamo-edit-btn');
+        var form = document.getElementById('chi-siamo-edit-form');
+        var cancel = document.getElementById('chi-siamo-cancel');
+
+        if (btn && form) {
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            form.style.display = 'block';
+            btn.parentElement.style.display = 'none';
+          });
+        }
+        if (cancel && form) {
+          cancel.addEventListener('click', function () {
+            form.style.display = 'none';
+            // se vuoi ri-mostrare la matita:
+            var btnWrap = document.querySelector('[style*="chi_siamo_edit_btn_style"]') || document.querySelector('#chi-siamo-edit-btn')?.parentElement;
+            // fallback: mostra il wrapper del bottone
+            var wrapper = document.getElementById('chi-siamo-edit-btn')?.parentElement;
+            if (wrapper) wrapper.style.display = 'block';
+          });
+        }
+      })();
+    </script>
   </body>
 </html>
